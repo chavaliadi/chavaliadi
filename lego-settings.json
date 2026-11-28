@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-lego.svg",
+  "growingAnimation": true,
+  "backgroundColor": "#fff8e7",
+  "foregroundColor": "#1b2a34",
+  "strongColor": "#c91a09",
+  "weakColor": "#6c6e68",
+  "radarColor": "#0055bf",
+  "contribColors": ["#a0a5a9", "#4b9f4a", "#f2cd37", "#fe8a18", "#c91a09"]
+}
