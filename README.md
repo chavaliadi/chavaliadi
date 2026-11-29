@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0055bf,100:c91a09&height=180&section=header&text=Hi%2C%20I'm%20YOUR%20NAME&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0055bf,100:c91a09&height=180&section=header&text=Hi%2C%20I'm%20Adithya%20Chavali&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0055BF&center=true&vCenter=true&width=600&lines=Building+AI+%2B+full-stack+products;Static+analysis+%7C+Learning+platforms+%7C+Geospatial;Open+to+internships+%26+collaboration" />
@@ -8,9 +8,9 @@
 
 <br/>
 
-<a href="https://github.com/chavaliadi/portfolio"><img src="https://img.shields.io/badge/Portfolio-0055BF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-C91A09?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://portfolio-pi-khaki-j5s4qcu57o.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0055BF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/adithya-chavali-381729310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:adithya3218@gmail.com"><img src="https://img.shields.io/badge/Email-C91A09?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
@@ -22,7 +22,7 @@
 </div>
 
 ### 👋 About me
-- 🎓 CS student, graduating 2027
+- 🎓 ECE student, graduating 2027
 - 🔭 Building tools around code analysis, AI learning platforms and geospatial systems
 - 🌱 Currently sharpening DSA and system design
 - 📫 Reach me on LinkedIn or email
