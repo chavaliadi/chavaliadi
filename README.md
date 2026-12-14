@@ -1,55 +1,47 @@
-<div align="center">
+# Adithya Chavali
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0055bf,100:c91a09&height=180&section=header&text=Hi%2C%20I'm%20Adithya%20Chavali&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+B.Tech ECE student at IIIT Allahabad, graduating in 2027.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0055BF&center=true&vCenter=true&width=600&lines=Building+AI+%2B+full-stack+products;Static+analysis+%7C+Learning+platforms+%7C+Geospatial;Open+to+internships+%26+collaboration" />
-</a>
+[Portfolio](https://portfolio-pi-khaki-j5s4qcu57o.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/adithya-chavali-381729310/) · [Email](mailto:adithya3218@gmail.com)
 
-<br/>
+## About me
 
-<a href="https://portfolio-pi-khaki-j5s4qcu57o.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0055BF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/adithya-chavali-381729310/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:adithya3218@gmail.com"><img src="https://img.shields.io/badge/Email-C91A09?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+I like building things and thinking about how they can actually help people, mostly developer tools and AI products. I play football, usually as the playmaker, and I enjoy the same kind of work in code: the quiet parts that make everything else work. I also love LEGO, which is why my contribution graph is a LEGO city.
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-lego-dark.svg">
+  <img alt="3D LEGO contribution city" src="./profile-3d-contrib/profile-lego-light.svg" width="100%">
+</picture>
 
----
+## Projects
 
-### 🧱 My contribution city
-<div align="center">
-  <img src="./profile-3d-contrib/profile-lego.svg" width="100%" />
-</div>
-
-### 👋 About me
-- 🎓 ECE student, graduating 2027
-- 🔭 Building tools around code analysis, AI learning platforms and geospatial systems
-- 🌱 Currently sharpening DSA and system design
-- 📫 Reach me on LinkedIn or email
-
-### 🛠️ Tech stack
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,postgres,git,vscode,vercel" />
-</p>
-
-### 🚀 Featured projects
 | Project | What it does | Stack |
 |---|---|---|
-| [**Aurelin**](https://github.com/chavaliadi/aurelin) | Static code analysis & architecture insights | TypeScript |
-| [**Conceptra**](https://github.com/chavaliadi/conceptra) | AI adaptive learning platform | Python |
-| [**Conquer**](https://github.com/chavaliadi/conquer) | Full-stack app, live in production | TypeScript |
-| [**GeoMind**](https://github.com/chavaliadi/geomind) | Geospatial task orchestration with an ML classifier | JavaScript |
-| [**KnowledgeHub**](https://github.com/chavaliadi/knowledge-hub) | AI-powered personal knowledge base / bookmark manager | TypeScript |
-| [**DevLog**](https://github.com/chavaliadi/devlog) | ADD ONE LINE HERE | TypeScript |
+| [Aurelin](https://github.com/chavaliadi/aurelin) · [live](https://aurelin-chi.vercel.app) | Upload a file or a whole ZIP and Aurelin maps how your code is connected, finds circular imports and risky patterns, and gives a maintainability score with clear reasons. An LLM only explains the results, so the score never comes from AI guesses. | TypeScript, Convex, Babel, Tree-sitter, Groq |
+| [Conquer](https://github.com/chavaliadi/conquer) · [live](https://conquer-drab.vercel.app) | A mock interview app that reads your resume and asks about your own projects. It asks follow-ups, makes questions easier or harder based on your answers, and scores each answer using both an LLM and simple checks. | Next.js, React, TypeScript, Tailwind, Drizzle, PostgreSQL, Clerk, Groq, Gemini |
+| [KnowledgeHub](https://github.com/chavaliadi/knowledge-hub) | A place to save notes, code snippets, bookmarks and files, then search them or chat with them. Search mixes meaning-based and keyword search, and a Chrome extension saves pages in one click. | Bun, Express, TypeScript, React, Vite, Tailwind, Supabase, pgvector, Gemini, Groq |
+| [GeoMind](https://github.com/chavaliadi/geomind) | Type your errands in plain words, like "buy medicine before dinner", and it groups them, finds nearby shops and plans a route. If a map or ML service fails, it falls back to a simpler answer instead of breaking. Fixing a database index made location queries about 16x faster. Working prototype. | Express, PostgreSQL, PostGIS, FastAPI, scikit-learn, React, Leaflet, Expo, Clerk |
+| [DevLog](https://github.com/chavaliadi/devlog) | Reads your commits and code changes and turns them into daily summaries, a skills profile and resume bullet points. GitHub tokens are stored encrypted, and background jobs handle the heavy syncing. | Node.js, Express, TypeScript, Prisma, PostgreSQL, Redis, BullMQ, React, Vite, Groq |
+| [Watchdog](https://github.com/chavaliadi/watchdog) | Checks whether websites and servers are up, retries before calling one down, and sends a webhook alert when it fails. Comes with a React dashboard and Prometheus metrics. Built for self-hosting; login isn't added yet. | Go, PostgreSQL, React, TypeScript, TanStack Query, Docker, GitHub Actions |
+| [Conceptra](https://github.com/chavaliadi/conceptra) | Upload a course syllabus and it breaks it into topics and their order, then builds a day-by-day study plan with spaced-repetition reviews. The LLM only reads the syllabus and writes quizzes; the plan comes from regular code. | FastAPI, SQLAlchemy, PostgreSQL, React, Vite, Tailwind, Groq |
+| [VectorVault](https://github.com/chavaliadi/vectorvault) | My own implementation of HNSW, the algorithm behind fast vector search, with a visual player that shows the search step by step on real word embeddings. | Python, NumPy, FastAPI, React, D3.js |
+| [Benizakura](https://github.com/chavaliadi/benizakura) | A research project on testing AI apps the way we test code: did a prompt or model change quietly make answers worse? Still early, and checking the judge against human reviewers is pending. | Python |
 
-### 📊 GitHub stats
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chavaliadi&show_icons=true&hide_border=false&include_all_commits=true&title_color=C91A09&text_color=1B2A34&icon_color=0055BF&bg_color=FFF8E7&border_color=F2CD37" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chavaliadi&layout=compact&hide_border=false&title_color=C91A09&text_color=1B2A34&bg_color=FFF8E7&border_color=F2CD37" />
-</div>
+## Academic projects
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chavaliadi&background=FFF8E7&border=F2CD37&ring=C91A09&fire=FE8A18&currStreakNum=1B2A34&sideNums=1B2A34&currStreakLabel=0055BF&sideLabels=0055BF&dates=6C6E68" />
-</div>
+- [HappiScope](https://github.com/chavaliadi/happiscope): explores 19 years of World Happiness Report data for 165 countries with regression, random forest and clustering, and tests whether happiness stops rising with income. *Python, Streamlit, pandas, statsmodels, scikit-learn, Plotly.*
+- [Multimodal Emotion Platform](https://github.com/chavaliadi/multi-modal-emotion): guesses emotion from live webcam and voice, combines both, and says "not sure" when confidence is low. *FastAPI, DeepFace, librosa, OpenCV, React.*
+- [Venus-MRS](https://github.com/chavaliadi/Venus-MRS): a pipeline to compare radar images of Venus taken years apart and spot real surface changes. Tested on synthetic images so far. *Python.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c91a09,100:0055bf&height=100&section=footer" width="100%"/>
+## Stack
+
+**Languages:** TypeScript, JavaScript, Python, Go
+**Frontend:** React, Next.js, Vite, Tailwind CSS, D3.js, Three.js, Leaflet, Expo, Streamlit
+**Backend:** Node.js, Express, Bun, FastAPI, Clerk
+**Data:** PostgreSQL, PostGIS, pgvector, Supabase, Prisma, Drizzle, SQLAlchemy, Redis, BullMQ, Convex
+**AI and data science:** Groq, Gemini, scikit-learn, statsmodels, pandas, NumPy, Plotly, DeepFace, librosa, OpenCV
+**Tools:** Docker, GitHub Actions, Prometheus, Vercel
+
+## Now
+
+Practicing DSA and system design.
