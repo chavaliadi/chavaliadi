@@ -35,12 +35,12 @@ I like building things and thinking about how they can actually help people, mos
 
 ## Stack
 
-**Languages:** TypeScript, JavaScript, Python, Go
-**Frontend:** React, Next.js, Vite, Tailwind CSS, D3.js, Three.js, Leaflet, Expo, Streamlit
-**Backend:** Node.js, Express, Bun, FastAPI, Clerk
-**Data:** PostgreSQL, PostGIS, pgvector, Supabase, Prisma, Drizzle, SQLAlchemy, Redis, BullMQ, Convex
-**AI and data science:** Groq, Gemini, scikit-learn, statsmodels, pandas, NumPy, Plotly, DeepFace, librosa, OpenCV
-**Tools:** Docker, GitHub Actions, Prometheus, Vercel
+- **Languages:** TypeScript, JavaScript, Python, Go
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, D3.js, Three.js, Leaflet, Expo, Streamlit
+- **Backend:** Node.js, Express, Bun, FastAPI, Clerk
+- **Data:** PostgreSQL, PostGIS, pgvector, Supabase, Prisma, Drizzle, SQLAlchemy, Redis, BullMQ, Convex
+- **AI and data science:** Groq, Gemini, scikit-learn, statsmodels, pandas, NumPy, Plotly, DeepFace, librosa, OpenCV
+- **Tools:** Docker, GitHub Actions, Prometheus, Vercel
 
 ## Now
 
