@@ -1,11 +1,24 @@
-{
-  "type": "normal",
-  "fileName": "profile-lego.svg",
-  "growingAnimation": true,
-  "backgroundColor": "#fff8e7",
-  "foregroundColor": "#1b2a34",
-  "strongColor": "#c91a09",
-  "weakColor": "#6c6e68",
-  "radarColor": "#0055bf",
-  "contribColors": ["#a0a5a9", "#4b9f4a", "#f2cd37", "#fe8a18", "#c91a09"]
-}
+[
+  {
+    "type": "normal",
+    "fileName": "profile-lego-light.svg",
+    "growingAnimation": true,
+    "backgroundColor": "#ffffff",
+    "foregroundColor": "#1f2328",
+    "strongColor": "#c91a09",
+    "weakColor": "#656d76",
+    "radarColor": "#0055bf",
+    "contribColors": ["#d0d7de", "#4b9f4a", "#f2cd37", "#fe8a18", "#c91a09"]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-lego-dark.svg",
+    "growingAnimation": true,
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#f2cd37",
+    "weakColor": "#8b949e",
+    "radarColor": "#4493f8",
+    "contribColors": ["#21262d", "#4b9f4a", "#f2cd37", "#fe8a18", "#c91a09"]
+  }
+]
