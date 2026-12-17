@@ -21,6 +21,8 @@ jobs:
           SETTING_JSON: ./lego-settings.json
       - name: Remove radar chart
         run: python3 scripts/strip_radar.py profile-3d-contrib/profile-lego-light.svg profile-3d-contrib/profile-lego-dark.svg
+            - name: Crop to last 6 months
+        run: python3 scripts/crop_city.py 26 profile-3d-contrib/profile-lego-light.svg profile-3d-contrib/profile-lego-dark.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions
