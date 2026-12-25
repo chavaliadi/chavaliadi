@@ -17,14 +17,14 @@ I like building things and thinking about how they can actually help people, mos
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Aurelin](https://github.com/chavaliadi/aurelin) · [live](https://aurelin-chi.vercel.app) | Upload a file or a whole ZIP and Aurelin maps how your code is connected, finds circular imports and risky patterns, and gives a maintainability score with clear reasons. An LLM only explains the results, so the score never comes from AI guesses. | TypeScript, Convex, Babel, Tree-sitter, Groq |
-| [Conquer](https://github.com/chavaliadi/conquer) · [live](https://conquer-drab.vercel.app) | A mock interview app that reads your resume and asks about your own projects. It asks follow-ups, makes questions easier or harder based on your answers, and scores each answer using both an LLM and simple checks. | Next.js, React, TypeScript, Tailwind, Drizzle, PostgreSQL, Clerk, Groq, Gemini |
-| [KnowledgeHub](https://github.com/chavaliadi/knowledge-hub) | A place to save notes, code snippets, bookmarks and files, then search them or chat with them. Search mixes meaning-based and keyword search, and a Chrome extension saves pages in one click. | Bun, Express, TypeScript, React, Vite, Tailwind, Supabase, pgvector, Gemini, Groq |
-| [GeoMind](https://github.com/chavaliadi/geomind) | Type your errands in plain words, like "buy medicine before dinner", and it groups them, finds nearby shops and plans a route. If a map or ML service fails, it falls back to a simpler answer instead of breaking. Fixing a database index made location queries about 16x faster. Working prototype. | Express, PostgreSQL, PostGIS, FastAPI, scikit-learn, React, Leaflet, Expo, Clerk |
-| [DevLog](https://github.com/chavaliadi/devlog) | Reads your commits and code changes and turns them into daily summaries, a skills profile and resume bullet points. GitHub tokens are stored encrypted, and background jobs handle the heavy syncing. | Node.js, Express, TypeScript, Prisma, PostgreSQL, Redis, BullMQ, React, Vite, Groq |
-| [Watchdog](https://github.com/chavaliadi/watchdog) | Checks whether websites and servers are up, retries before calling one down, and sends a webhook alert when it fails. Comes with a React dashboard and Prometheus metrics. Built for self-hosting; login isn't added yet. | Go, PostgreSQL, React, TypeScript, TanStack Query, Docker, GitHub Actions |
-| [Conceptra](https://github.com/chavaliadi/conceptra) | Upload a course syllabus and it breaks it into topics and their order, then builds a day-by-day study plan with spaced-repetition reviews. The LLM only reads the syllabus and writes quizzes; the plan comes from regular code. | FastAPI, SQLAlchemy, PostgreSQL, React, Vite, Tailwind, Groq |
-| [VectorVault](https://github.com/chavaliadi/vectorvault) | My own implementation of HNSW, the algorithm behind fast vector search, with a visual player that shows the search step by step on real word embeddings. | Python, NumPy, FastAPI, React, D3.js |
+| [Aurelin](https://github.com/chavaliadi/aurelin) · [live](https://aurelin-chi.vercel.app) | Upload a file or a whole ZIP and Aurelin maps how your code is connected, finds circular imports and risky patterns, and gives a maintainability score with clear reasons. An LLM only explains the results, so the score never comes from AI guesses. | TypeScript, Convex, Babel, Tree-sitter |
+| [Conquer](https://github.com/chavaliadi/conquer) · [live](https://conquer-drab.vercel.app) | A mock interview app that reads your resume and asks about your own projects. It asks follow-ups, makes questions easier or harder based on your answers, and scores each answer using both an LLM and simple checks. | Next.js, TypeScript, PostgreSQL, Groq |
+| [KnowledgeHub](https://github.com/chavaliadi/knowledge-hub) | A place to save notes, code snippets, bookmarks and files, then search them or chat with them. Search mixes meaning-based and keyword search, and a Chrome extension saves pages in one click. | TypeScript, Bun, Supabase, pgvector |
+| [GeoMind](https://github.com/chavaliadi/geomind) | Type your errands in plain words, like "buy medicine before dinner", and it groups them, finds nearby shops and plans a route. If a map or ML service fails, it falls back to a simpler answer instead of breaking. Fixing a database index made location queries about 16x faster. Working prototype. | PostGIS, FastAPI, scikit-learn, React |
+| [DevLog](https://github.com/chavaliadi/devlog) | Reads your commits and code changes and turns them into daily summaries, a skills profile and resume bullet points. GitHub tokens are stored encrypted, and background jobs handle the heavy syncing. | TypeScript, Prisma, Redis, BullMQ |
+| [Watchdog](https://github.com/chavaliadi/watchdog) | Checks whether websites and servers are up, retries before calling one down, and sends a webhook alert when it fails. Comes with a React dashboard and Prometheus metrics. Built for self-hosting; login isn't added yet. | Go, PostgreSQL, React, Docker |
+| [Conceptra](https://github.com/chavaliadi/conceptra) | Upload a course syllabus and it breaks it into topics and their order, then builds a day-by-day study plan with spaced-repetition reviews. The LLM only reads the syllabus and writes quizzes; the plan comes from regular code. | FastAPI, PostgreSQL, React, Groq |
+| [VectorVault](https://github.com/chavaliadi/vectorvault) | My own implementation of HNSW, the algorithm behind fast vector search, with a visual player that shows the search step by step on real word embeddings. | Python, NumPy, FastAPI, D3.js |
 | [Benizakura](https://github.com/chavaliadi/benizakura) | A research project on testing AI apps the way we test code: did a prompt or model change quietly make answers worse? Still early, and checking the judge against human reviewers is pending. | Python |
 
 ## Academic projects
@@ -35,13 +35,19 @@ I like building things and thinking about how they can actually help people, mos
 
 ## Stack
 
-- **Languages:** TypeScript, JavaScript, Python, Go
+**Languages:** TypeScript, JavaScript, Python, Go
+
+<details>
+<summary>Everything I've used across these projects</summary>
+
 - **Frontend:** React, Next.js, Vite, Tailwind CSS, D3.js, Three.js, Leaflet, Expo, Streamlit
-- **Backend:** Node.js, Express, Bun, FastAPI, Clerk
+- **Backend:** Node.js, Express, Bun, FastAPI
 - **Data:** PostgreSQL, PostGIS, pgvector, Supabase, Prisma, Drizzle, SQLAlchemy, Redis, BullMQ, Convex
 - **AI and data science:** Groq, Gemini, scikit-learn, statsmodels, pandas, NumPy, Plotly, DeepFace, librosa, OpenCV
-- **Tools:** Docker, GitHub Actions, Prometheus, Vercel
+- **Tools:** Docker, GitHub Actions, Prometheus, Vercel, Clerk
+
+</details>
 
 ## Now
 
-Practicing DSA and system design.
+Practicing DSA and system design, and looking for software and AI engineering internships and new-grad roles.
